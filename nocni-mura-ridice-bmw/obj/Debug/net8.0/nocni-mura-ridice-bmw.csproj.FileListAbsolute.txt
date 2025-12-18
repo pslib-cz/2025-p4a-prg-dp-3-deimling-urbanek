@@ -1,0 +1,14 @@
+C:\Users\harry\source\repos\2025-p4a-prg-dp-3-deimling-urbanek\nocni-mura-ridice-bmw\bin\Debug\net8.0\nocni-mura-ridice-bmw.exe
+C:\Users\harry\source\repos\2025-p4a-prg-dp-3-deimling-urbanek\nocni-mura-ridice-bmw\bin\Debug\net8.0\nocni-mura-ridice-bmw.deps.json
+C:\Users\harry\source\repos\2025-p4a-prg-dp-3-deimling-urbanek\nocni-mura-ridice-bmw\bin\Debug\net8.0\nocni-mura-ridice-bmw.runtimeconfig.json
+C:\Users\harry\source\repos\2025-p4a-prg-dp-3-deimling-urbanek\nocni-mura-ridice-bmw\bin\Debug\net8.0\nocni-mura-ridice-bmw.dll
+C:\Users\harry\source\repos\2025-p4a-prg-dp-3-deimling-urbanek\nocni-mura-ridice-bmw\bin\Debug\net8.0\nocni-mura-ridice-bmw.pdb
+C:\Users\harry\source\repos\2025-p4a-prg-dp-3-deimling-urbanek\nocni-mura-ridice-bmw\obj\Debug\net8.0\nocni-mura-ridice-bmw.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\harry\source\repos\2025-p4a-prg-dp-3-deimling-urbanek\nocni-mura-ridice-bmw\obj\Debug\net8.0\nocni-mura-ridice-bmw.AssemblyInfoInputs.cache
+C:\Users\harry\source\repos\2025-p4a-prg-dp-3-deimling-urbanek\nocni-mura-ridice-bmw\obj\Debug\net8.0\nocni-mura-ridice-bmw.AssemblyInfo.cs
+C:\Users\harry\source\repos\2025-p4a-prg-dp-3-deimling-urbanek\nocni-mura-ridice-bmw\obj\Debug\net8.0\nocni-mura-ridice-bmw.csproj.CoreCompileInputs.cache
+C:\Users\harry\source\repos\2025-p4a-prg-dp-3-deimling-urbanek\nocni-mura-ridice-bmw\obj\Debug\net8.0\nocni-mura-ridice-bmw.dll
+C:\Users\harry\source\repos\2025-p4a-prg-dp-3-deimling-urbanek\nocni-mura-ridice-bmw\obj\Debug\net8.0\refint\nocni-mura-ridice-bmw.dll
+C:\Users\harry\source\repos\2025-p4a-prg-dp-3-deimling-urbanek\nocni-mura-ridice-bmw\obj\Debug\net8.0\nocni-mura-ridice-bmw.pdb
+C:\Users\harry\source\repos\2025-p4a-prg-dp-3-deimling-urbanek\nocni-mura-ridice-bmw\obj\Debug\net8.0\nocni-mura-ridice-bmw.genruntimeconfig.cache
+C:\Users\harry\source\repos\2025-p4a-prg-dp-3-deimling-urbanek\nocni-mura-ridice-bmw\obj\Debug\net8.0\ref\nocni-mura-ridice-bmw.dll
